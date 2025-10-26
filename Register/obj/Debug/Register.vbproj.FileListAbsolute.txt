@@ -1,0 +1,12 @@
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\bin\Debug\Register.exe.config
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\bin\Debug\Register.exe
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\bin\Debug\Register.pdb
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\bin\Debug\Register.xml
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\bin\Debug\MySql.Data.dll
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\bin\Debug\MySql.Data.xml
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\obj\Debug\Register.Form1.resources
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\obj\Debug\Register.Resources.resources
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\obj\Debug\Register.vbproj.GenerateResource.Cache
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\obj\Debug\Register.exe
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\obj\Debug\Register.xml
+E:\COURS 2eme ANNEE\VbDotNet\Projet VB\travail a faire\Register\Register\obj\Debug\Register.pdb
